@@ -6,7 +6,8 @@ Design-only specification archive for the **Universal Achievement Tracker** SQLi
 
 | Revision | File | Notes |
 |---|---|---|
-| **Rev 9 (Latest)** | [08-schema-v23-proposal-rev9.md](./08-schema-v23-proposal-rev9.md) | Final Rev 9 addressing all 8 technical review findings |
+| **Rev 10 (Latest)** | [09-schema-v23-proposal-rev10.md](./09-schema-v23-proposal-rev10.md) | Rev 10 correction pass (Gregorian SQL timestamps, ownership transition guards, lossless multi-lineage device detachment, full digest audit, 13-reader inventory, SQLite 3.49.1 trigger verification contract) |
+| **Rev 9** | [08-schema-v23-proposal-rev9.md](./08-schema-v23-proposal-rev9.md) | Rev 9 addressing all 8 Rev 8 review findings |
 | **Rev 8** | [07-schema-v23-proposal-rev8.md](./07-schema-v23-proposal-rev8.md) | Rev 8 technical corrections |
 | **Rev 7** | [06-schema-v23-proposal-rev7.md](./06-schema-v23-proposal-rev7.md) | Rev 7 technical corrections |
 | **Rev 6** | [05-schema-v23-proposal-rev6.md](./05-schema-v23-proposal-rev6.md) | Rev 6 technical corrections |
