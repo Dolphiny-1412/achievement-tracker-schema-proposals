@@ -6,7 +6,8 @@ Design-only specification archive and codebase-audited implementation plan for t
 
 | Document | File | Notes |
 |---|---|---|
-| **Implementation Plan (Latest)** | [11-schema-v23-implementation-plan.md](./11-schema-v23-implementation-plan.md) | Codebase-audited Implementation Readiness & Execution Plan (Phases 0–9, 4 verified blockers, migration safety plan, 18-area test matrix, risk register) |
+| **Phase 0 Decision Review (Latest)** | [12-schema-v23-phase0-decision-review.md](./12-schema-v23-phase0-decision-review.md) | Phase 0 Decision Review (Decisions A–D, Rev 11 Addenda B & C, 9-dimension independent risk review, live-caller audit, Phase 1 preview — all 6 items pending explicit user approval) |
+| **Implementation Plan** | [11-schema-v23-implementation-plan.md](./11-schema-v23-implementation-plan.md) | Codebase-audited Implementation Readiness & Execution Plan (Phases 0–9, recovery safety hardening, R1–R11 failure-injection matrix, Decisions A–D pending approval) |
 | **Final Rev 11 (Authoritative Spec)** | [10-schema-v23-proposal-rev11.md](./10-schema-v23-proposal-rev11.md) | Final Rev 11 correction pass (SQL splitter independent `CASE ... END` vs. trigger `BEGIN ... END` nesting, concrete Rev 10/11 trigger splitter regression test, standardized `test_achievement_events_immutability_sqlite_3491`) |
 | **Rev 10** | [09-schema-v23-proposal-rev10.md](./09-schema-v23-proposal-rev10.md) | Rev 10 correction pass (Gregorian SQL timestamps, ownership transition guards, lossless multi-lineage device detachment, full digest audit, 13-reader inventory, SQLite 3.49.1 trigger verification contract) |
 | **Rev 9** | [08-schema-v23-proposal-rev9.md](./08-schema-v23-proposal-rev9.md) | Rev 9 addressing all 8 Rev 8 review findings |
